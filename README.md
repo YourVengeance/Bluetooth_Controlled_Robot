@@ -1,2 +1,2 @@
-# Bluetooth_Controlled_Robot
-Built a wireless robotic control system enabling real-time directional navigation via Bluetooth communication, integrating serial data processing with low-level motor control using an H-bridge driver.
+Bluetooth-Controlled Differential Drive Robot using Arduino
+Designed and developed a Bluetooth-controlled mobile robot using an Arduino Uno, HC-05 Bluetooth module, and L298N motor driver. The system receives real-time control commands (forward, backward, left, right, stop) from a wireless interface and translates them into motor actions using differential drive principles. Implemented serial communication via SoftwareSerial and PWM-based speed control to drive DC motors efficiently. This project demonstrates fundamentals of embedded systems, wireless communication, and motor control.
